@@ -111,7 +111,7 @@ jobs:
           DB_USERNAME: algoliax
           POSTGRES_HOST: localhost
           POSTGRES_PORT: 5432
-      - image: postgres:15-alpine
+      - image: postgres:19-alpine
         environment:
           POSTGRES_USER: algoliax
           POSTGRES_PASSWORD: postgres
